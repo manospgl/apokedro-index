@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=64", "setuptools-scm>=8"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apokedro-index"
+version = "0.1.0"
+description = "Apokedro Decentralization Index — measure governance decentralization from voting-power distributions"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "Stamatis Manos Papangelou", email = "stpapangelou@gmail.com"},
+]
+keywords = [
+    "decentralization",
+    "dao",
+    "governance",
+    "voting-power",
+    "blockchain",
+    "apokedro",
+    "index",
+    "nash-equilibrium",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = [
+    "numpy>=1.21",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/spapangelou/apokedro-index"
+Repository = "https://github.com/spapangelou/apokedro-index"
+Issues = "https://github.com/spapangelou/apokedro-index/issues"
+
+[project.scripts]
+apokedro = "apokedro.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["apokedro*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
