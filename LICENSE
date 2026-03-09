@@ -1,16 +1,31 @@
-MIT License
+Apokedro Index — Custom Non-Commercial License
 
-Copyright (c) 2024 Stamatis Manos Papangelou
+Copyright (c) 2024 Stamatis Manos Papangelou. All rights reserved.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+of this software and associated documentation files (the "Software"), to use,
+copy, modify, and distribute the Software for personal, academic, and
+non-commercial research purposes only, subject to the following conditions:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. NON-COMMERCIAL USE ONLY. The Software may not be used, in whole or in part,
+   for any commercial purpose without prior written permission from the
+   copyright holder. "Commercial purpose" includes, but is not limited to:
+   (a) incorporation into a product or service offered for sale or fee;
+   (b) use in a commercial consulting engagement;
+   (c) use by a for-profit entity for internal business operations.
+
+2. COMMERCIAL LICENSING. For commercial use, please contact the copyright
+   holder at stpapangelou@gmail.com to obtain a commercial licence.
+
+3. ATTRIBUTION. The above copyright notice and this permission notice shall be
+   included in all copies or substantial portions of the Software.
+
+4. CITATION. Any academic publication or research output that uses the Software
+   must cite the following paper:
+
+   Papangelou, S., Christodoulou, K., & Inglezakis, A. (2025).
+   "Apokedro: A Decentralization Index for DAOs and Beyond."
+   Blockchains, 3(1), 4. https://doi.org/10.3390/blockchains3010004
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,

@@ -7,7 +7,7 @@ name = "apokedro-index"
 version = "0.1.0"
 description = "Apokedro Decentralization Index — measure governance decentralization from voting-power distributions"
 readme = "README.md"
-license = {text = "MIT"}
+license = {text = "Non-Commercial Use Only"}
 requires-python = ">=3.9"
 authors = [
     {name = "Stamatis Manos Papangelou", email = "stpapangelou@gmail.com"},
@@ -26,7 +26,7 @@ classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Science/Research",
     "Intended Audience :: Developers",
-    "License :: OSI Approved :: MIT License",
+    "License :: Other/Proprietary License",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.9",
@@ -47,9 +47,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/spapangelou/apokedro-index"
-Repository = "https://github.com/spapangelou/apokedro-index"
-Issues = "https://github.com/spapangelou/apokedro-index/issues"
+Homepage = "https://github.com/manospgl/apokedro-index"
+Repository = "https://github.com/manospgl/apokedro-index"
+Issues = "https://github.com/manospgl/apokedro-index/issues"
 
 [project.scripts]
 apokedro = "apokedro.cli:main"

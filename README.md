@@ -1,6 +1,6 @@
 # Apokedro Decentralization Index
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: Non-Commercial](https://img.shields.io/badge/License-Non--Commercial-red.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
 
 A game-theoretic measure of governance decentralization for DAOs, blockchains, and any weighted-voting system.
@@ -20,7 +20,7 @@ pip install apokedro-index
 Or install from source:
 
 ```bash
-git clone https://github.com/spapangelou/apokedro-index.git
+git clone https://github.com/manospgl/apokedro-index.git
 cd apokedro-index
 pip install .
 ```
@@ -200,15 +200,25 @@ pytest
 If you use the Apokedro Index in your research, please cite:
 
 ```bibtex
-@phdthesis{papangelou2025decentralization,
-  author  = {Papangelou, Stamatis Manos},
-  title   = {Decentralization in {DAOs}},
-  school  = {University of Nicosia},
-  year    = {2025},
-  type    = {{PhD} Thesis}
+@article{papangelou2025apokedro,
+  title     = {Apokedro: A Decentralization Index for {DAOs} and Beyond},
+  author    = {Papangelou, Stamatis and Christodoulou, Klitos and Inglezakis, Antonios},
+  journal   = {Blockchains},
+  volume    = {3},
+  number    = {1},
+  pages     = {4},
+  year      = {2025},
+  publisher = {MDPI},
+  doi       = {10.3390/blockchains3010004}
 }
 ```
 
+**Paper**: Papangelou, S., Christodoulou, K., & Inglezakis, A. (2025). Apokedro: A Decentralization Index for DAOs and Beyond. *Blockchains*, 3(1), 4. https://doi.org/10.3390/blockchains3010004
+
 ## License
 
-MIT License. Copyright (c) 2024 Stamatis Manos Papangelou. See [LICENSE](LICENSE) for details.
+**Non-Commercial Use Only.** Copyright (c) 2024 Stamatis Manos Papangelou.
+
+This software is free for personal, academic, and non-commercial research use. Commercial use requires a separate licence — contact stpapangelou@gmail.com.
+
+See [LICENSE](LICENSE) for full terms.
